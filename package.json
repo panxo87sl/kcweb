@@ -8,7 +8,8 @@
     "devh": "vite --host",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "version": "node scripts/generar-sitemap.mjs && git add public/sitemap.xml"
   },
   "dependencies": {
     "react": "^19.2.0",

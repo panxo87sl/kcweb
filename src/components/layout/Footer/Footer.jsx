@@ -246,13 +246,6 @@ export default function Footer() {
               </a>
             </li>
 
-            {/* <li className="footerList__item">
-              <span className="footerIcon">{iconPhone}</span>
-              <a className="footerLink" href="tel:+56987654321">
-                Estética: +56 9 8765 4321
-              </a>
-            </li> */}
-
             <li className="footerList__item">
               <span className="footerIcon">{iconWsp}</span>
               <a
