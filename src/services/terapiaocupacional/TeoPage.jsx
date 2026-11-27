@@ -1,5 +1,6 @@
 import "./TeoPage.css";
 import { Helmet } from "react-helmet-async";
+import BreadcrumbData from "../../components/common/BreadcrumbData/BreadcrumbData";
 import InfoDecoBlock from "../ui/InfoDecoBlock";
 import SingleProfessionalShowcase from "../ui/SingleProfessionalShowcase";
 import TopicChipGrid from "../ui/TopicChipGrid";
@@ -15,6 +16,7 @@ export default function TeoPage() {
         />
         <link rel="canonical" href="https://www.kineclin.cl/terapia-ocupacional" />
       </Helmet>
+      <BreadcrumbData name="Terapia ocupacional" path="/terapia-ocupacional" />
 
       <main className="teoPage">
         <header className="teoHero">

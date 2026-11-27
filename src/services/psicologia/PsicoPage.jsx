@@ -1,5 +1,6 @@
 import "./PsicoPage.css";
 import { Helmet } from "react-helmet-async";
+import BreadcrumbData from "../../components/common/BreadcrumbData/BreadcrumbData";
 import ActionButton from "../../components/common/ActionButton/ActionButton";
 import TripleProfessionalShowcase from "../ui/TripleProfessionalShowcase";
 import TopicChipGrid from "../ui/TopicChipGrid";
@@ -15,6 +16,7 @@ export default function PsicoPage() {
         />
         <link rel="canonical" href="https://www.kineclin.cl/psicologia" />
       </Helmet>
+      <BreadcrumbData name="Psicología" path="/psicologia" />
 
       <main className="psicoPage">
         <section className="psicoHero">

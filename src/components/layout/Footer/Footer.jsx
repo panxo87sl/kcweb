@@ -1,4 +1,5 @@
 import pkg from "../../../../package.json";
+import { negocio } from "../../../data/negocioData";
 import "./Footer.css";
 
 export default function Footer() {
@@ -123,6 +124,27 @@ export default function Footer() {
     </svg>
   );
 
+  const iconClock = (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height={res}
+      fill="none"
+      stroke="#fff"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth="1.5"
+      className="icon icon-tabler icons-tabler-outline icon-tabler-clock"
+      viewBox="0 0 24 24"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <path fill="none" stroke="none" d="M0 0h24v24H0z" />
+      <path d="M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0" />
+      <path d="M12 7v5l3 3" />
+    </svg>
+  );
+
   return (
     <footer className="siteFooter" aria-label="Footer Kineclin">
       <div className="siteFooter__inner">
@@ -241,8 +263,8 @@ export default function Footer() {
           <ul className="footerList" aria-label="Datos de contacto">
             <li className="footerList__item">
               <span className="footerIcon">{iconPhone}</span>
-              <a className="footerLink" href="tel:+56553330382">
-                +56 55 333 0382
+              <a className="footerLink" href={`tel:${negocio.phoneLink}`}>
+                {negocio.phone}
               </a>
             </li>
 
@@ -271,8 +293,8 @@ export default function Footer() {
             </li>
             <li className="footerList__item">
               <span className="footerIcon">{iconMail}</span>
-              <a className="footerLink" href="mailto:contacto@kineclin.cl">
-                contacto@kineclin.cl
+              <a className="footerLink" href={`mailto:${negocio.email}`}>
+                {negocio.email}
               </a>
             </li>
             <li className="footerList__item">
@@ -296,8 +318,20 @@ export default function Footer() {
                 target="_blank"
                 rel="noreferrer"
               >
-                Copiapó 739, Of. 303, Antofagasta
+                {negocio.address.street}, {negocio.address.city}
               </a>
+            </li>
+            <li className="footerList__item footerList__item--hours">
+              <span className="footerIcon">{iconClock}</span>
+              <div className="footerHours">
+                <p className="footerHours__title">Horario de recepción</p>
+                {negocio.openingHours.map((hours) => (
+                  <p className="footerHours__line" key={hours.label}>
+                    {hours.label}: {hours.opens} a {hours.closes}
+                  </p>
+                ))}
+                <p className="footerHours__note">Atención profesional según agenda</p>
+              </div>
             </li>
           </ul>
           <div className="footerMap" role="region" aria-label="Mapa de ubicación">

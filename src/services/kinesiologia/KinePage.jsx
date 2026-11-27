@@ -1,5 +1,6 @@
 import "./KinePage.css";
 import { Helmet } from "react-helmet-async";
+import BreadcrumbData from "../../components/common/BreadcrumbData/BreadcrumbData";
 import ActionButton from "../../components/common/ActionButton/ActionButton";
 import InfoDecoBlock from "../ui/InfoDecoBlock";
 import KineTeamShowcase from "../ui/KineTeamShowcase";
@@ -16,6 +17,7 @@ export default function KinePage() {
         />
         <link rel="canonical" href="https://www.kineclin.cl/kinesiologia" />
       </Helmet>
+      <BreadcrumbData name="Kinesiología" path="/kinesiologia" />
 
       <main className="kinePage">
         <header className="kineHero">

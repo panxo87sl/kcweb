@@ -1,5 +1,6 @@
 import "./DomiPage.css";
 import { Helmet } from "react-helmet-async";
+import BreadcrumbData from "../../components/common/BreadcrumbData/BreadcrumbData";
 import ActionButton from "../../components/common/ActionButton/ActionButton";
 import InfoDecoBlock from "../ui/InfoDecoBlock";
 import ServiceDropdown from "../ui/ServiceDropdown";
@@ -297,6 +298,7 @@ export default function DomiPage() {
         />
         <link rel="canonical" href="https://www.kineclin.cl/atencion-domiciliaria" />
       </Helmet>
+      <BreadcrumbData name="Atención domiciliaria" path="/atencion-domiciliaria" />
 
       <main className="domiPage">
         <header className="domiHero">

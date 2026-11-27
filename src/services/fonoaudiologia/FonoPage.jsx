@@ -1,5 +1,6 @@
 import "./FonoPage.css";
 import { Helmet } from "react-helmet-async";
+import BreadcrumbData from "../../components/common/BreadcrumbData/BreadcrumbData";
 import InfoDecoBlock from "../ui/InfoDecoBlock";
 import DualProfessionalShowcase from "../ui/DualProfessionalShowcase";
 import TopicChipGrid from "../ui/TopicChipGrid";
@@ -15,6 +16,7 @@ export default function FonoPage() {
         />
         <link rel="canonical" href="https://www.kineclin.cl/fonoaudiologia" />
       </Helmet>
+      <BreadcrumbData name="Fonoaudiología" path="/fonoaudiologia" />
 
       <main className="fonoPage">
         <header className="fonoHero">

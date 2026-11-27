@@ -90,6 +90,30 @@
   display: block;
 }
 
+/* Horario de recepción */
+.footerList__item--hours {
+  align-items: flex-start;
+}
+
+/* Usa blanco sin transparencia para cumplir el contraste mínimo sobre el gris del pie */
+.footerHours {
+  color: #fff;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.footerHours p {
+  margin: 0;
+}
+
+.footerHours__title {
+  font-weight: 600;
+}
+
+.footerHours__note {
+  font-size: 12px;
+}
+
 /* Social */
 .footerSocialGroup {
   margin-bottom: 18px;

@@ -1,5 +1,6 @@
 import "./OsteoPage.css";
 import { Helmet } from "react-helmet-async";
+import BreadcrumbData from "../../components/common/BreadcrumbData/BreadcrumbData";
 import SingleProfessionalShowcase from "../ui/SingleProfessionalShowcase";
 import ApproachSection from "../ui/ApproachSection";
 import CardShowcaseGrid from "../ui/CardShowcaseGrid";
@@ -16,6 +17,7 @@ export default function OsteoPage() {
         />
         <link rel="canonical" href="https://www.kineclin.cl/osteopatia" />
       </Helmet>
+      <BreadcrumbData name="Osteopatía" path="/osteopatia" />
 
       <main className="osteoPage">
         <header className="osteoHero">

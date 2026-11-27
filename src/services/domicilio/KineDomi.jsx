@@ -1,5 +1,6 @@
 import "./KineDomi.css";
 import { Helmet } from "react-helmet-async";
+import BreadcrumbData from "../../components/common/BreadcrumbData/BreadcrumbData";
 import ActionButton from "../../components/common/ActionButton/ActionButton";
 import InfoDecoBlock from "../ui/InfoDecoBlock";
 import TopicChipGrid from "../ui/TopicChipGrid";
@@ -15,6 +16,7 @@ export default function KineDomi() {
         />
         <link rel="canonical" href="https://www.kineclin.cl/kinesiologia-domiciliaria" />
       </Helmet>
+      <BreadcrumbData name="Kinesiología domiciliaria" path="/kinesiologia-domiciliaria" />
 
       <main className="kineDomiPage">
         <header className="kineDomiHero">

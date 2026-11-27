@@ -1,5 +1,6 @@
 import "./EnfermeriaPage.css";
 import { Helmet } from "react-helmet-async";
+import BreadcrumbData from "../../components/common/BreadcrumbData/BreadcrumbData";
 import SingleProfessionalShowcase from "../ui/SingleProfessionalShowcase";
 import InfoDecoBlock from "../ui/InfoDecoBlock";
 import ServiceDropdown from "../ui/ServiceDropdown";
@@ -15,6 +16,7 @@ export default function EnfermeriaPage() {
         />
         <link rel="canonical" href="https://www.kineclin.cl/enfermeria" />
       </Helmet>
+      <BreadcrumbData name="Enfermería" path="/enfermeria" />
 
       <main className="enfermeriaPage">
         <header className="enfermeriaHero">

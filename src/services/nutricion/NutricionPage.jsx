@@ -1,5 +1,6 @@
 import "./NutricionPage.css";
 import { Helmet } from "react-helmet-async";
+import BreadcrumbData from "../../components/common/BreadcrumbData/BreadcrumbData";
 import InfoDecoBlock from "../ui/InfoDecoBlock";
 import TripleProfessionalShowcase from "../ui/TripleProfessionalShowcase";
 import TopicChipGrid from "../ui/TopicChipGrid";
@@ -15,6 +16,7 @@ export default function NutricionPage() {
         />
         <link rel="canonical" href="https://www.kineclin.cl/nutricion" />
       </Helmet>
+      <BreadcrumbData name="Nutrición" path="/nutricion" />
 
       <main className="nutricionPage">
         <header className="nutricionHero">

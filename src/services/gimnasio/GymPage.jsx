@@ -1,6 +1,7 @@
 import "./GymPage.css";
 import ServicesCardGrid from "../ui/ServicesCardGrid";
 import { Helmet } from "react-helmet-async";
+import BreadcrumbData from "../../components/common/BreadcrumbData/BreadcrumbData";
 import ActionButton from "../../components/common/ActionButton/ActionButton";
 import InfoDecoBlock from "../ui/InfoDecoBlock";
 import DualProfessionalShowcase from "../ui/DualProfessionalShowcase";
@@ -17,6 +18,7 @@ export default function GymPage() {
         />
         <link rel="canonical" href="https://www.kineclin.cl/gimnasio" />
       </Helmet>
+      <BreadcrumbData name="Gimnasio" path="/gimnasio" />
 
       <main className="gimnasioPage">
         <header className="gimnasioHero">
