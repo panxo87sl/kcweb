@@ -22,6 +22,7 @@ export function buildClinicaSchema(negocio) {
       streetAddress: negocio.address.street,
       addressLocality: negocio.address.city,
       addressRegion: negocio.address.region,
+      postalCode: negocio.address.postalCode,
       addressCountry: negocio.address.country,
     },
     geo: {

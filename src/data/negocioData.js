@@ -11,6 +11,7 @@ export const negocio = {
     street: "Copiapó 739, Of. 303",
     city: "Antofagasta",
     region: "Antofagasta",
+    postalCode: "1271677",
     country: "CL",
   },
   geo: {
