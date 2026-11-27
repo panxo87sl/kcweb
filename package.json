@@ -6,10 +6,10 @@
   "scripts": {
     "dev": "vite",
     "devh": "vite --host",
-    "build": "vite build",
+    "build": "vite build && node scripts/generar-rutas.js",
     "lint": "eslint .",
     "preview": "vite preview",
-    "version": "node scripts/generar-sitemap.mjs && git add public/sitemap.xml"
+    "version": "node scripts/generar-sitemap.js && git add public/sitemap.xml"
   },
   "dependencies": {
     "react": "^19.2.0",
