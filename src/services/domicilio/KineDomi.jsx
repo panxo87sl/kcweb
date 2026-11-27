@@ -12,7 +12,7 @@ export default function KineDomi() {
         <title>Kinesiología Domiciliaria en Antofagasta | KINECLIN</title>
         <meta
           name="description"
-          content="Kinesiología domiciliaria en Antofagasta para adultos, personas mayores y niños: rehabilitación funcional, respiratoria, neurológica, post cirugía, movilidad, fuerza y equilibrio."
+          content="Kinesiología domiciliaria en Antofagasta para adultos, personas mayores y niños: rehabilitación funcional, respiratoria, neurológica y post cirugía."
         />
         <link rel="canonical" href="https://www.kineclin.cl/kinesiologia-domiciliaria" />
       </Helmet>

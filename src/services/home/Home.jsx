@@ -16,10 +16,12 @@ export default function Home() {
         <link rel="canonical" href="https://www.kineclin.cl/" />
       </Helmet>
 
-      <Hero />
-      <HeroCarousel autoPlay={true} intervalMs={6500} />
-      <AboutSection />
-      <ServicesSection />
+      <main className="homePage">
+        <Hero />
+        <HeroCarousel autoPlay={true} intervalMs={6500} />
+        <AboutSection />
+        <ServicesSection />
+      </main>
     </>
   );
 }

@@ -150,12 +150,12 @@ export default function Footer() {
       <div className="siteFooter__inner">
         {/* Col 1: Brand */}
         <div className="footerCol footerCol__brand">
-          <h3 className="footerCol__title">
+          <h2 className="footerCol__title">
             <span className="footerBrand__mark" aria-hidden="true">
               +
             </span>
             Kineclin
-          </h3>
+          </h2>
 
           <nav className="footerLinks" aria-label="Enlaces Kineclin">
             <a className="footerLink" href="#top">
@@ -190,7 +190,7 @@ export default function Footer() {
 
         {/* Col 2: Síguenos */}
         <div className="footerCol footerCol__social">
-          <h3 className="footerCol__title">Síguenos</h3>
+          <h2 className="footerCol__title">Síguenos</h2>
           <div className="footerSocialGroup__container">
             <div className="footerSocialGroup">
               <p className="footerSocialGroup__title">Centro de Salud</p>
@@ -258,7 +258,7 @@ export default function Footer() {
         </div>
         {/* Col 2: Contacto */}
         <div className="footerCol footerCol__contact">
-          <h3 className="footerCol__title">Contáctanos</h3>
+          <h2 className="footerCol__title">Contáctanos</h2>
 
           <ul className="footerList" aria-label="Datos de contacto">
             <li className="footerList__item">
@@ -308,7 +308,7 @@ export default function Footer() {
 
         {/* Col 4: Mapa */}
         <div className="footerCol footerCol__map">
-          <h3 className="footerCol__title">Ubicación</h3>
+          <h2 className="footerCol__title">Ubicación</h2>
           <ul className="footerList" aria-label="Datos de contacto">
             <li className="footerList__item">
               <span className="footerIcon">{iconMap}</span>

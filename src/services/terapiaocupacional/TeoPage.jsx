@@ -12,7 +12,7 @@ export default function TeoPage() {
         <title>Terapia Ocupacional en Antofagasta | KINECLIN Centro de Salud</title>
         <meta
           name="description"
-          content="Terapia ocupacional en Antofagasta para adultos y personas mayores: rehabilitación neurológica, cognitiva y funcional, autonomía, independencia, ayudas técnicas y participación comunitaria."
+          content="Terapia ocupacional en Antofagasta para adultos y personas mayores: rehabilitación neurológica y cognitiva, autonomía en la vida diaria y ayudas técnicas."
         />
         <link rel="canonical" href="https://www.kineclin.cl/terapia-ocupacional" />
       </Helmet>

@@ -128,8 +128,8 @@
   color: var(--kineclin-azul);
 }
 
-.tripleProfessionalShowcase__text h1 {
-  margin-bottom: 8px;
+.tripleProfessionalShowcase__badgeText {
+  margin: 0 0 8px 0;
   font-weight: 800;
   font-size: 14px;
   text-align: center;

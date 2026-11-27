@@ -61,67 +61,67 @@ export default function PsicoPage() {
             "Procesos personales",
           ]}
         />
-      </main>
-      <section className="psicoSection psicoSection--white">
-        <section className="psicoSection psicoSection--alt">
-          <TripleProfessionalShowcase
-            title="Conoce a nuestras profesionales"
-            professionals={[
-              {
-                image: "/psicologia/psicPaulina.jpg",
-                name: "Psic. Paulina García",
-                badgeText: "Atención desde los 14 años",
-                text: "Acompaña a adolescentes y adultos en procesos de autoconocimiento y bienestar emocional, integrando Terapia de Aceptación y Compromiso (ACT) con Mindfulness Relacional para promover una relación más compasiva consigo mismo.",
-                wsp: true,
-                wspLink: "https://wa.me/56950833838",
-                wspMsg:
-                  "Hola, quisiera agendar una cita con psicóloga Paulina Garcia. ¿Me podrían indicar disponibilidad?",
-                wspGTag: "AW-17683213103/K8QLCM-4vJocEK_WgfBB",
-                agenda: true,
-                agendaLink:
-                  "https://99cc847c17b2db7b36831a8547ec3db203e2aff1.agenda.softwaremedilink.com/agenda/profesional?modalidad=1&id_profesional=10&id_motivo_especialidad=17",
-                agendaGTag: "AW-17683213103/yzWkCJ6bwJocEK_WgfBB",
-              },
-              {
-                image: "/psicologia/psicFernanda.jpg",
-                name: "Psic. Fernanda Riveros",
-                badgeText: "Atención desde los 18 años",
-                text: "Psicóloga clínica con enfoque sistémico y perspectiva de género. Acompaña procesos terapéuticos en adultos desde un espacio seguro y personalizado, promoviendo la conexión entre cuerpo, mente y emociones.",
-                wsp: true,
-                wspLink: "https://wa.me/56950833838",
-                wspMsg:
-                  "Hola, quisiera agendar una cita con psicóloga Fernanda Riveros. ¿Me podrían indicar disponibilidad?",
-                wspGTag: "AW-17683213103/6y8eCPbSp5ocEK_WgfBB",
-                agenda: true,
-                agendaLink:
-                  "https://99cc847c17b2db7b36831a8547ec3db203e2aff1.agenda.softwaremedilink.com/agenda/profesional?modalidad=1&id_profesional=36&id_motivo_especialidad=17",
-                agendaGTag: "AW-17683213103/XXxMCNDEu5ocEK_WgfBB",
-              },
-              {
-                image: "/psicologia/psicValentina.jpg",
-                name: "Psic. Valentina González",
-                badgeText: "Atención desde los 14 años",
-                text: "Acompaña a adolescentes y adultos en procesos de autoconocimiento y transformación desde un enfoque integrador, adaptado a las necesidades y objetivos de cada persona. Brinda un espacio de escucha flexible y respetuoso de cada proceso terapéutico.",
-                wsp: true,
-                wspLink: "https://wa.me/56950833838",
-                wspMsg:
-                  "Hola, quisiera agendar una cita con psicóloga Valentina González. ¿Me podrían indicar disponibilidad?",
-                agenda: true,
-                agendaLink:
-                  "https://99cc847c17b2db7b36831a8547ec3db203e2aff1.agenda.softwaremedilink.com/agenda/profesional?modalidad=1&id_profesional=40",
-              },
-            ]}
-          />
+        <section className="psicoSection psicoSection--white">
+          <section className="psicoSection psicoSection--alt">
+            <TripleProfessionalShowcase
+              title="Conoce a nuestras profesionales"
+              professionals={[
+                {
+                  image: "/psicologia/psicPaulina.jpg",
+                  name: "Psic. Paulina García",
+                  badgeText: "Atención desde los 14 años",
+                  text: "Acompaña a adolescentes y adultos en procesos de autoconocimiento y bienestar emocional, integrando Terapia de Aceptación y Compromiso (ACT) con Mindfulness Relacional para promover una relación más compasiva consigo mismo.",
+                  wsp: true,
+                  wspLink: "https://wa.me/56950833838",
+                  wspMsg:
+                    "Hola, quisiera agendar una cita con psicóloga Paulina Garcia. ¿Me podrían indicar disponibilidad?",
+                  wspGTag: "AW-17683213103/K8QLCM-4vJocEK_WgfBB",
+                  agenda: true,
+                  agendaLink:
+                    "https://99cc847c17b2db7b36831a8547ec3db203e2aff1.agenda.softwaremedilink.com/agenda/profesional?modalidad=1&id_profesional=10&id_motivo_especialidad=17",
+                  agendaGTag: "AW-17683213103/yzWkCJ6bwJocEK_WgfBB",
+                },
+                {
+                  image: "/psicologia/psicFernanda.jpg",
+                  name: "Psic. Fernanda Riveros",
+                  badgeText: "Atención desde los 18 años",
+                  text: "Psicóloga clínica con enfoque sistémico y perspectiva de género. Acompaña procesos terapéuticos en adultos desde un espacio seguro y personalizado, promoviendo la conexión entre cuerpo, mente y emociones.",
+                  wsp: true,
+                  wspLink: "https://wa.me/56950833838",
+                  wspMsg:
+                    "Hola, quisiera agendar una cita con psicóloga Fernanda Riveros. ¿Me podrían indicar disponibilidad?",
+                  wspGTag: "AW-17683213103/6y8eCPbSp5ocEK_WgfBB",
+                  agenda: true,
+                  agendaLink:
+                    "https://99cc847c17b2db7b36831a8547ec3db203e2aff1.agenda.softwaremedilink.com/agenda/profesional?modalidad=1&id_profesional=36&id_motivo_especialidad=17",
+                  agendaGTag: "AW-17683213103/XXxMCNDEu5ocEK_WgfBB",
+                },
+                {
+                  image: "/psicologia/psicValentina.jpg",
+                  name: "Psic. Valentina González",
+                  badgeText: "Atención desde los 14 años",
+                  text: "Acompaña a adolescentes y adultos en procesos de autoconocimiento y transformación desde un enfoque integrador, adaptado a las necesidades y objetivos de cada persona. Brinda un espacio de escucha flexible y respetuoso de cada proceso terapéutico.",
+                  wsp: true,
+                  wspLink: "https://wa.me/56950833838",
+                  wspMsg:
+                    "Hola, quisiera agendar una cita con psicóloga Valentina González. ¿Me podrían indicar disponibilidad?",
+                  agenda: true,
+                  agendaLink:
+                    "https://99cc847c17b2db7b36831a8547ec3db203e2aff1.agenda.softwaremedilink.com/agenda/profesional?modalidad=1&id_profesional=40",
+                },
+              ]}
+            />
+          </section>
         </section>
-      </section>
-      <section className="psicoSection psicoSection--soft">
-        <div className="psicoSection__inner psicoSection__inner--center">
-          <p className="psicoText__lead">
-            A veces dar el primer paso es lo más difícil. Estamos aquí para acompañarte,
-            escucharte y ayudarte a ordenar lo que estás viviendo.
-          </p>
-        </div>
-      </section>
+        <section className="psicoSection psicoSection--soft">
+          <div className="psicoSection__inner psicoSection__inner--center">
+            <p className="psicoText__lead">
+              A veces dar el primer paso es lo más difícil. Estamos aquí para acompañarte,
+              escucharte y ayudarte a ordenar lo que estás viviendo.
+            </p>
+          </div>
+        </section>
+      </main>
     </>
   );
 }
