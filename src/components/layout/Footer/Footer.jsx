@@ -11,10 +11,10 @@ export default function Footer() {
       height={res}
       fill="none"
       stroke="#fff"
-      stroke-linecap="round"
-      stroke-linejoin="round"
-      stroke-width="1.5"
-      class="icon icon-tabler icons-tabler-outline icon-tabler-device-landline-phone"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth="1.5"
+      className="icon icon-tabler icons-tabler-outline icon-tabler-device-landline-phone"
       viewBox="0 0 24 24"
     >
       <path fill="none" stroke="none" d="M0 0h24v24H0z" />
@@ -112,10 +112,10 @@ export default function Footer() {
       height={res}
       fill="none"
       stroke="#fff"
-      stroke-linecap="round"
-      stroke-linejoin="round"
-      stroke-width="1.5"
-      class="icon icon-tabler icons-tabler-outline icon-tabler-map-pin"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth="1.5"
+      className="icon icon-tabler icons-tabler-outline icon-tabler-map-pin"
       viewBox="0 0 24 24"
     >
       <path fill="none" stroke="none" d="M0 0h24v24H0z" />

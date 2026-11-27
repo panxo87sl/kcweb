@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
+import { Routes, Route, useLocation } from "react-router-dom";
 
 import Navbar from "./components/layout/Navbar/Navbar";
 import Footer from "./components/layout/Footer/Footer";
@@ -42,9 +42,11 @@ function LayoutWrapper({ children }) {
   );
 }
 
+// El enrutador lo agrega quien usa App: main.jsx en el navegador y prerenderizarPagina.jsx
+// al compilar.
 export default function App() {
   return (
-    <BrowserRouter>
+    <>
       <ScrollToTop />
       <ScrollToHash />
 
@@ -74,6 +76,6 @@ export default function App() {
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </LayoutWrapper>
-    </BrowserRouter>
+    </>
   );
 }

@@ -23,9 +23,13 @@ function clinicaSchemaPlugin() {
 }
 
 // https://vite.dev/config/
-export default defineConfig({
+export default defineConfig(({ isSsrBuild }) => ({
   plugins: [react(), clinicaSchemaPlugin()],
   define: {
     "import.meta.env.VITE_APP_VERSION": JSON.stringify(pkg.version),
   },
-});
+  build: {
+    // La compilación que dibuja las páginas (dist-ssr) no necesita las imágenes de public.
+    copyPublicDir: !isSsrBuild,
+  },
+}));
