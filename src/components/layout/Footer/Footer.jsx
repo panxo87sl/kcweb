@@ -1,5 +1,7 @@
+import { Link } from "react-router-dom";
 import pkg from "../../../../package.json";
 import { negocio } from "../../../data/negocioData";
+import { serviciosCentro, serviciosDomicilio } from "../../../data/serviciosData";
 import "./Footer.css";
 
 export default function Footer() {
@@ -163,7 +165,7 @@ export default function Footer() {
             </a>
             <a
               className="footerLink"
-              href="https://kineclin.cl/estetica"
+              href="https://www.instagram.com/kineclin_estetica/"
               target="_blank"
               rel="noreferrer"
             >
@@ -188,7 +190,20 @@ export default function Footer() {
           </nav>
         </div>
 
-        {/* Col 2: Síguenos */}
+        {/* Col 2: Servicios */}
+        <div className="footerCol footerCol__services">
+          <h2 className="footerCol__title">Servicios</h2>
+
+          <nav className="footerLinks footerLinks--services" aria-label="Servicios">
+            {[...serviciosCentro, ...serviciosDomicilio].map((servicio) => (
+              <Link className="footerLink" key={servicio.route} to={servicio.route}>
+                {servicio.name}
+              </Link>
+            ))}
+          </nav>
+        </div>
+
+        {/* Col 3: Síguenos */}
         <div className="footerCol footerCol__social">
           <h2 className="footerCol__title">Síguenos</h2>
           <div className="footerSocialGroup__container">
@@ -256,7 +271,7 @@ export default function Footer() {
             </div>
           </div>
         </div>
-        {/* Col 2: Contacto */}
+        {/* Col 4: Contacto */}
         <div className="footerCol footerCol__contact">
           <h2 className="footerCol__title">Contáctanos</h2>
 
@@ -306,7 +321,7 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* Col 4: Mapa */}
+        {/* Col 5: Mapa */}
         <div className="footerCol footerCol__map">
           <h2 className="footerCol__title">Ubicación</h2>
           <ul className="footerList" aria-label="Datos de contacto">

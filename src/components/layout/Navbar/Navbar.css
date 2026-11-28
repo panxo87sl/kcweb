@@ -13,7 +13,8 @@
   position: fixed;
   top: 15px;
   left: 50%;
-  width: 70%;
+  /* Mide el 70%, pero no menos de 990px (sin pasar del 94%), para que el menú quepa en una línea */
+  width: max(70%, min(990px, 94%));
   /* width: min(1100px, calc(100% - 32px)); */
   height: 76px;
   transform: translateX(-50%);
@@ -44,6 +45,7 @@
 }
 .navPill__link {
   opacity: 0.85;
+  white-space: nowrap;
 }
 .navPill__link:hover {
   opacity: 1;
@@ -118,6 +120,110 @@
 }
 .navPill__dropdownLink:hover {
   background: rgba(0, 0, 0, 0.08);
+}
+
+/* listas desplegables del menú */
+.navMenu {
+  position: relative;
+}
+.navMenu__head {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.navMenu__toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #111827;
+  cursor: pointer;
+}
+.navMenu__toggle:hover {
+  background: rgba(0, 0, 0, 0.06);
+}
+.navMenu__icon {
+  width: 16px;
+  height: 16px;
+  transition: transform 200ms ease;
+}
+.navMenu--open .navMenu__icon {
+  transform: rotate(180deg);
+}
+/* El relleno superior mantiene el mouse sobre el menú mientras baja hacia la lista */
+.navMenu__panel {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  padding-top: 26px;
+  visibility: hidden;
+  opacity: 0;
+  transition:
+    opacity 150ms ease,
+    visibility 150ms ease;
+}
+.navMenu--open .navMenu__panel {
+  visibility: visible;
+  opacity: 1;
+}
+.navMenu__list {
+  display: grid;
+  gap: 2px;
+  min-width: 240px;
+  margin: 0;
+  padding: 8px;
+  list-style: none;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.12);
+}
+.navMenu__link {
+  display: block;
+  padding: 9px 12px;
+  border-radius: 10px;
+  color: #111827;
+  white-space: nowrap;
+}
+.navMenu__link:hover {
+  background: rgba(0, 0, 0, 0.06);
+}
+
+/* en el menú móvil la lista se abre dentro del mismo menú */
+.navPill__dropdown {
+  max-height: calc(100vh - 110px);
+  overflow-y: auto;
+}
+.navPill__dropdown .navMenu__head .navPill__dropdownLink {
+  flex: 1;
+}
+.navPill__dropdown .navMenu__toggle {
+  width: 44px;
+  height: 44px;
+  background: rgba(0, 0, 0, 0.04);
+  border-radius: 12px;
+}
+.navPill__dropdown .navMenu__panel {
+  display: none;
+  position: static;
+  padding-top: 4px;
+  visibility: visible;
+  opacity: 1;
+}
+.navPill__dropdown .navMenu--open .navMenu__panel {
+  display: block;
+}
+.navPill__dropdown .navMenu__list {
+  min-width: 0;
+  padding: 0 0 0 12px;
+  box-shadow: none;
+}
+.navPill__dropdown .navMenu__link {
+  padding: 11px 12px;
 }
 
 #about {

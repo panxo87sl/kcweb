@@ -2,6 +2,8 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 
 import ActionButton from "../../common/ActionButton/ActionButton";
+import NavMenu from "./NavMenu";
+import { serviciosCentro, serviciosDomicilio } from "../../../data/serviciosData";
 
 import "./Navbar.css";
 
@@ -22,12 +24,20 @@ export default function Navbar() {
           <Link className="navPill__link" to="/#about">
             Quienes Somos
           </Link>
-          <Link className="navPill__link" to="/#services">
-            Nuestros Servicios
-          </Link>
-          <Link className="navPill__link" to="/#atencion-domiciliaria-home">
-            Atención Domiciliaria
-          </Link>
+          <NavMenu
+            label="Nuestros Servicios"
+            to="/#services"
+            items={serviciosCentro}
+            linkClassName="navPill__link"
+            openOnHover
+          />
+          <NavMenu
+            label="Atención Domiciliaria"
+            to="/#atencion-domiciliaria-home"
+            items={serviciosDomicilio}
+            linkClassName="navPill__link"
+            openOnHover
+          />
         </div>
 
         <div className="navPill__right__desk">
@@ -61,20 +71,20 @@ export default function Navbar() {
           <Link className="navPill__dropdownLink" to="/#about" onClick={() => setOpen(false)}>
             Quienes Somos
           </Link>
-          <Link
-            className="navPill__dropdownLink"
+          <NavMenu
+            label="Nuestros Servicios"
             to="/#services"
-            onClick={() => setOpen(false)}
-          >
-            Nuestros Servicios
-          </Link>
-          <Link
-            className="navPill__dropdownLink"
+            items={serviciosCentro}
+            linkClassName="navPill__dropdownLink"
+            onNavigate={() => setOpen(false)}
+          />
+          <NavMenu
+            label="Atención Domiciliaria"
             to="/#atencion-domiciliaria-home"
-            onClick={() => setOpen(false)}
-          >
-            Atención Domiciliaria
-          </Link>
+            items={serviciosDomicilio}
+            linkClassName="navPill__dropdownLink"
+            onNavigate={() => setOpen(false)}
+          />
         </div>
       </nav>
     </header>
