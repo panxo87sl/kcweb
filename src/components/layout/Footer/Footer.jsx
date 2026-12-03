@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import pkg from "../../../../package.json";
 import { negocio } from "../../../data/negocioData";
-import { serviciosCentro, serviciosDomicilio } from "../../../data/serviciosData";
+import { servicios } from "../../../data/serviciosData";
 import "./Footer.css";
 
 export default function Footer() {
@@ -195,7 +195,7 @@ export default function Footer() {
           <h2 className="footerCol__title">Servicios</h2>
 
           <nav className="footerLinks footerLinks--services" aria-label="Servicios">
-            {[...serviciosCentro, ...serviciosDomicilio].map((servicio) => (
+            {servicios.map((servicio) => (
               <Link className="footerLink" key={servicio.route} to={servicio.route}>
                 {servicio.name}
               </Link>
