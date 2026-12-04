@@ -89,7 +89,7 @@ const pages = [
     route: "/contactanos",
     changefreq: "yearly",
     priority: "0.6",
-    paths: ["src/services/contactanos"],
+    paths: ["src/services/contactanos", "src/data/contactanos"],
   },
 ];
 

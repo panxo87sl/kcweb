@@ -88,3 +88,152 @@
 .btnSecondary:hover {
   background: #d1d5db;
 }
+
+.contactField .contactField__ayuda {
+  color: #4b5563;
+  font-size: 12px;
+}
+
+.contactField__ayuda a {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+/* Sin esto la lista de cargos y los archivos ensanchan la página en el celular */
+.contactField input,
+.contactField select,
+.contactField textarea {
+  width: 100%;
+  min-width: 0;
+}
+
+.contactField .contactConsent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-weight: 400;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.contactField .contactConsent input {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  margin: 0;
+  accent-color: var(--kineclin-azul);
+  cursor: pointer;
+}
+
+.contactColumn,
+.contactRow {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+/* Sale de la pantalla sin usar display: none, que algunos robots detectan */
+.contactForm .contactTrap {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+}
+
+.contactForm {
+  position: relative;
+}
+
+.contactStatus {
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.contactStatus--ok {
+  background: #dcfce7;
+  color: #14532d;
+}
+
+.contactStatus--error {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.contactActions button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+/* En escritorio el formulario usa dos columnas para verse con poco o ningún desplazamiento */
+@media (min-width: 1024px) {
+  .contactSection {
+    padding: 92px 0 32px;
+  }
+
+  .contactContainer {
+    width: min(95%, 1120px);
+    padding: 12px 32px;
+  }
+
+  .contactTitle {
+    font-size: 24px;
+    margin: 0 0 8px;
+  }
+
+  .contactForm {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 8px 32px;
+  }
+
+  .contactColumn,
+  .contactRow {
+    gap: 7px;
+  }
+
+  .contactRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: end;
+  }
+
+  .contactField {
+    gap: 4px;
+  }
+
+  .contactField input,
+  .contactField select,
+  .contactField textarea {
+    padding: 5px 10px;
+  }
+
+  .contactRow--archivos {
+    align-items: start;
+  }
+
+  .contactField textarea {
+    height: 56px;
+  }
+
+  /* Estas partes ocupan el ancho de las dos columnas */
+  .contactForm > .contactField,
+  .contactForm > div[aria-live],
+  .contactForm > .contactActions {
+    grid-column: 1 / -1;
+  }
+
+  /* La autorización va separada de las columnas */
+  .contactForm > .contactField {
+    align-items: center;
+    margin-top: 12px;
+  }
+
+  .contactActions {
+    margin-top: 0;
+  }
+}

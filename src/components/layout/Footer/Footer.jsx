@@ -187,6 +187,9 @@ export default function Footer() {
             >
               Intranet
             </a>
+            <Link className="footerLink" to="/contactanos">
+              Trabaja con nosotros
+            </Link>
           </nav>
         </div>
 

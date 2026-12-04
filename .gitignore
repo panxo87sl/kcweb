@@ -29,8 +29,5 @@ CLAUDE.md
 *.sln
 *.sw?
 
-# Respaldos locales de archivos reemplazados
-backup
-
-# Informes de análisis
-informes
+# Extras que no forman parte del sitio: respaldos, informes y similares
+anexos
