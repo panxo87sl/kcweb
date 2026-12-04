@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import pkg from "../../../../package.json";
-import { negocio } from "../../../data/negocioData";
-import { servicios } from "../../../data/serviciosData";
+import { negocio } from "../../../data/seo/negocioData";
+import { servicios } from "../../../data/footer/serviciosData";
 import "./Footer.css";
 
 export default function Footer() {

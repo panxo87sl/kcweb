@@ -1,4 +1,4 @@
-import { negocio } from "../../../data/negocioData";
+import { negocio } from "../../../data/seo/negocioData";
 
 // Indica a Google la ruta de la página (Inicio > Servicio). No muestra nada en pantalla.
 export default function BreadcrumbData({ name, path }) {

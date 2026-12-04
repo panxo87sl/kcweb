@@ -6,7 +6,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import process from "node:process";
 import { pathToFileURL } from "node:url";
-import { negocio } from "../src/data/negocioData.js";
+import { negocio } from "../src/data/seo/negocioData.js";
 
 const appFile = "src/App.jsx";
 const outputFolder = "dist";

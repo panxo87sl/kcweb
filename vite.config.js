@@ -1,8 +1,8 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import pkg from "./package.json";
-import { negocio } from "./src/data/negocioData.js";
-import { buildClinicaSchema } from "./src/data/clinicaSchema.js";
+import { negocio } from "./src/data/seo/negocioData.js";
+import { buildClinicaSchema } from "./src/data/seo/clinicaSchema.js";
 
 // Inserta en index.html los datos estructurados de la clínica, así quedan en el HTML
 // aunque el buscador no ejecute JavaScript.
