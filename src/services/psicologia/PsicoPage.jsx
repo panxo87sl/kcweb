@@ -2,7 +2,7 @@ import "./PsicoPage.css";
 import { Helmet } from "react-helmet-async";
 import BreadcrumbData from "../../components/common/BreadcrumbData/BreadcrumbData";
 import ActionButton from "../../components/common/ActionButton/ActionButton";
-import TripleProfessionalShowcase from "../ui/TripleProfessionalShowcase";
+import MultiProfessionalShowcase from "../ui/MultiProfessionalShowcase";
 import TopicChipGrid from "../ui/TopicChipGrid";
 
 export default function PsicoPage() {
@@ -63,9 +63,22 @@ export default function PsicoPage() {
         />
         <section className="psicoSection psicoSection--white">
           <section className="psicoSection psicoSection--alt">
-            <TripleProfessionalShowcase
+            <MultiProfessionalShowcase
               title="Conoce a nuestras profesionales"
               professionals={[
+                {
+                  image: "/psicologia/psicRossie.jpg",
+                  name: "Psic. Rossie Dávila",
+                  badgeText: "Atención desde los 12 años",
+                  text: "Psicóloga clínica con enfoque cognitivo-conductual y terapias de tercera generación (ACT y DBT). Acompaña a adolescentes y adultos en ansiedad, ánimo, regulación emocional, neurodivergencias (TEA y TDAH), autoestima y duelo, además de terapia de pareja y evaluaciones psicométricas, en un espacio seguro, empático y basado en evidencia.",
+                  wsp: true,
+                  wspLink: "https://wa.me/56950833838",
+                  wspMsg:
+                    "Hola, quisiera agendar una cita con psicóloga Rossie Dávila. ¿Me podrían indicar disponibilidad?",
+                  agenda: true,
+                  agendaLink:
+                    "https://99cc847c17b2db7b36831a8547ec3db203e2aff1.agenda.softwaremedilink.com/agenda/profesional?id_profesional=44",
+                },
                 {
                   image: "/psicologia/psicPaulina.jpg",
                   name: "Psic. Paulina García",
@@ -80,6 +93,19 @@ export default function PsicoPage() {
                   agendaLink:
                     "https://99cc847c17b2db7b36831a8547ec3db203e2aff1.agenda.softwaremedilink.com/agenda/profesional?modalidad=1&id_profesional=10&id_motivo_especialidad=17",
                   agendaGTag: "AW-17683213103/yzWkCJ6bwJocEK_WgfBB",
+                },
+                {
+                  image: "/psicologia/psicValentina.jpg",
+                  name: "Psic. Valentina González",
+                  badgeText: "Atención desde los 14 años",
+                  text: "Acompaña a adolescentes y adultos en procesos de autoconocimiento y transformación desde un enfoque integrador, adaptado a las necesidades y objetivos de cada persona. Brinda un espacio de escucha flexible y respetuoso de cada proceso terapéutico.",
+                  wsp: true,
+                  wspLink: "https://wa.me/56950833838",
+                  wspMsg:
+                    "Hola, quisiera agendar una cita con psicóloga Valentina González. ¿Me podrían indicar disponibilidad?",
+                  agenda: true,
+                  agendaLink:
+                    "https://99cc847c17b2db7b36831a8547ec3db203e2aff1.agenda.softwaremedilink.com/agenda/profesional?modalidad=1&id_profesional=40",
                 },
                 {
                   image: "/psicologia/psicFernanda.jpg",
@@ -97,17 +123,17 @@ export default function PsicoPage() {
                   agendaGTag: "AW-17683213103/XXxMCNDEu5ocEK_WgfBB",
                 },
                 {
-                  image: "/psicologia/psicValentina.jpg",
-                  name: "Psic. Valentina González",
-                  badgeText: "Atención desde los 14 años",
-                  text: "Acompaña a adolescentes y adultos en procesos de autoconocimiento y transformación desde un enfoque integrador, adaptado a las necesidades y objetivos de cada persona. Brinda un espacio de escucha flexible y respetuoso de cada proceso terapéutico.",
+                  image: "/psicologia/psicMontserrat.jpg",
+                  name: "Psic. Montserrat Rivera",
+                  badgeText: "Atención desde los 18 años",
+                  text: "Psicóloga clínica diplomada en Trastornos de la Personalidad. Acompaña procesos terapéuticos desde un enfoque cognitivo constructivista, abordando vivencias traumáticas, neurodivergencia y ansiedad en adultos.",
                   wsp: true,
                   wspLink: "https://wa.me/56950833838",
                   wspMsg:
-                    "Hola, quisiera agendar una cita con psicóloga Valentina González. ¿Me podrían indicar disponibilidad?",
+                    "Hola, quisiera agendar una cita con psicóloga Montserrat Rivera. ¿Me podrían indicar disponibilidad?",
                   agenda: true,
                   agendaLink:
-                    "https://99cc847c17b2db7b36831a8547ec3db203e2aff1.agenda.softwaremedilink.com/agenda/profesional?modalidad=1&id_profesional=40",
+                    "https://99cc847c17b2db7b36831a8547ec3db203e2aff1.agenda.softwaremedilink.com/agenda/profesional?id_profesional=43",
                 },
               ]}
             />

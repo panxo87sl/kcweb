@@ -239,6 +239,20 @@ export default function KinePage() {
               moreLink: "/gimnasio",
             },
             {
+              image: "/kinesiologia/equipo/kinePaula.jpg",
+              name: "Paula Fernández",
+              specialtyLine1: "Musculoesquelético",
+              specialtyLine2: "Respiratorio",
+              colorProfile: "Centro",
+              decoCorner: "topRight",
+              wsp: true,
+              wspLink: "https://wa.me/56950833838",
+              wspMsg: "Hola! me gustaría agendar una cita para kinesiología con Paula Fernández",
+              agenda: true,
+              agendaLink:
+                "https://99cc847c17b2db7b36831a8547ec3db203e2aff1.agenda.softwaremedilink.com/agenda/profesional?id_profesional=41",
+            },
+            {
               image: "/kinesiologia/equipo/kineAlejandra.jpg",
               name: "Alejandra Piñones",
               specialtyLine1: "Domiciliaria",
