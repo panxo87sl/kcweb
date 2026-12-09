@@ -67,6 +67,7 @@ export default function PsicoPage() {
               title="Conoce a nuestras profesionales"
               professionals={[
                 {
+                  id: "rossie-davila",
                   image: "/psicologia/psicRossie.jpg",
                   name: "Psic. Rossie Dávila",
                   badgeText: "Atención desde los 12 años",
@@ -80,10 +81,13 @@ export default function PsicoPage() {
                     "https://99cc847c17b2db7b36831a8547ec3db203e2aff1.agenda.softwaremedilink.com/agenda/profesional?id_profesional=44",
                 },
                 {
+                  id: "paulina-garcia",
                   image: "/psicologia/psicPaulina.jpg",
                   name: "Psic. Paulina García",
                   badgeText: "Atención desde los 14 años",
-                  text: "Acompaña a adolescentes y adultos en procesos de autoconocimiento y bienestar emocional, integrando Terapia de Aceptación y Compromiso (ACT) con Mindfulness Relacional para promover una relación más compasiva consigo mismo.",
+                  shortText: "Acompaña a adolescentes y adultos en procesos de autoconocimiento.",
+                  longText:
+                    "Acompaña a adolescentes y adultos en procesos de autoconocimiento y bienestar emocional, integrando Terapia de Aceptación y Compromiso (ACT) con Mindfulness Relacional para promover una relación más compasiva consigo mismo.",
                   wsp: true,
                   wspLink: "https://wa.me/56950833838",
                   wspMsg:
@@ -95,10 +99,14 @@ export default function PsicoPage() {
                   agendaGTag: "AW-17683213103/yzWkCJ6bwJocEK_WgfBB",
                 },
                 {
+                  id: "valentina-gonzalez",
                   image: "/psicologia/psicValentina.jpg",
                   name: "Psic. Valentina González",
                   badgeText: "Atención desde los 14 años",
-                  text: "Acompaña a adolescentes y adultos en procesos de autoconocimiento y transformación desde un enfoque integrador, adaptado a las necesidades y objetivos de cada persona. Brinda un espacio de escucha flexible y respetuoso de cada proceso terapéutico.",
+                  shortText:
+                    "Acompaña a adolescentes y adultos en procesos de autoconocimiento y transformación.",
+                  longText:
+                    "Acompaña a adolescentes y adultos en procesos de autoconocimiento y transformación desde un enfoque integrador, adaptado a las necesidades y objetivos de cada persona. Brinda un espacio de escucha flexible y respetuoso de cada proceso terapéutico.",
                   wsp: true,
                   wspLink: "https://wa.me/56950833838",
                   wspMsg:
@@ -108,6 +116,7 @@ export default function PsicoPage() {
                     "https://99cc847c17b2db7b36831a8547ec3db203e2aff1.agenda.softwaremedilink.com/agenda/profesional?modalidad=1&id_profesional=40",
                 },
                 {
+                  id: "fernanda-riveros",
                   image: "/psicologia/psicFernanda.jpg",
                   name: "Psic. Fernanda Riveros",
                   badgeText: "Atención desde los 18 años",
@@ -123,6 +132,7 @@ export default function PsicoPage() {
                   agendaGTag: "AW-17683213103/XXxMCNDEu5ocEK_WgfBB",
                 },
                 {
+                  id: "montserrat-rivera",
                   image: "/psicologia/psicMontserrat.jpg",
                   name: "Psic. Montserrat Rivera",
                   badgeText: "Atención desde los 18 años",

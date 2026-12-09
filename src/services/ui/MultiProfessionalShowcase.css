@@ -52,13 +52,14 @@
    GRID
 ========================= */
 
-/* Tres por fila; las que sobran (5 profesionales = 3 + 2) quedan centradas. */
+/* Tres por fila; las que sobran (5 profesionales = 3 + 2) quedan centradas.
+   align-items: start evita que una tarjeta abierta estire a sus vecinas. */
 .multiProfessionalShowcase__grid {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 26px;
-  align-items: stretch;
+  align-items: flex-start;
 }
 
 /* =========================
@@ -89,7 +90,7 @@
 }
 
 .multiProfessionalShowcase__buttons {
-  margin-top: 22px;
+  margin-top: 36px;
   display: flex;
   gap: 10px;
   flex-direction: column;
@@ -143,6 +144,99 @@
   font-size: 14px;
   line-height: 1.5;
   color: #334155;
+}
+
+/* =========================
+   ACORDEÓN
+========================= */
+
+/* Resumen centrado. Con tres o dos columnas se reservan tres líneas para que los botones
+   queden alineados. */
+.multiProfessionalShowcase__text .multiProfessionalShowcase__shortText {
+  min-height: 4.5em;
+  text-align: center;
+}
+
+/* El espacio del botón existe aunque la tarjeta no se pueda expandir. */
+.multiProfessionalShowcase__toggleSlot {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 36px;
+  margin-top: 12px;
+}
+
+.multiProfessionalShowcase__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 16px;
+  border: 1px solid color-mix(in srgb, var(--kineclin-azul), transparent 55%);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--kineclin-azul);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.multiProfessionalShowcase__toggle:hover {
+  border-color: var(--kineclin-azul);
+  background: color-mix(in srgb, var(--kineclin-azul), #fff 92%);
+}
+
+.multiProfessionalShowcase__toggle:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--kineclin-azul), transparent 55%);
+  outline-offset: 2px;
+}
+
+/* Cerrado: fila de 0fr y contenido oculto. visibility espera a que termine la animación. */
+.multiProfessionalShowcase__panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  width: 100%;
+  max-width: 320px;
+  visibility: hidden;
+  transition:
+    grid-template-rows 0.3s ease,
+    visibility 0s linear 0.3s;
+}
+
+.multiProfessionalShowcase__panel--open {
+  grid-template-rows: 1fr;
+  visibility: visible;
+  transition:
+    grid-template-rows 0.3s ease,
+    visibility 0s;
+}
+
+.multiProfessionalShowcase__panelInner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.multiProfessionalShowcase__extended {
+  margin: 12px 0 0 0;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--kineclin-azul), #fff 92%);
+  color: #334155;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .multiProfessionalShowcase__panel,
+  .multiProfessionalShowcase__panel--open,
+  .multiProfessionalShowcase__toggle {
+    transition: none;
+  }
 }
 
 /* =========================
@@ -212,12 +306,17 @@
     display: none;
   }
 
+  /* Tablet: dos columnas (5 profesionales = 2 + 2 + 1 centrada). */
   .multiProfessionalShowcase__grid {
-    gap: 40px;
+    gap: 40px 26px;
   }
 
   .multiProfessionalShowcase__card {
-    flex-basis: 100%;
+    flex-basis: calc((100% - 26px) / 2);
+  }
+
+  .multiProfessionalShowcase__panel {
+    max-width: 100%;
   }
 
   .multiProfessionalShowcase__heading {
@@ -239,5 +338,16 @@
 
   .multiProfessionalShowcase__buttons {
     gap: 5px;
+  }
+}
+
+/* Móvil: una columna, sin reservar espacio extra para el resumen. */
+@media (max-width: 600px) {
+  .multiProfessionalShowcase__card {
+    flex-basis: 100%;
+  }
+
+  .multiProfessionalShowcase__text .multiProfessionalShowcase__shortText {
+    min-height: 0;
   }
 }
