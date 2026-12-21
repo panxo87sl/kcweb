@@ -53,10 +53,8 @@ export default function OsteoPage() {
           wsp={true}
           wspLink="https://wa.me/56950833838"
           wspMsg="Hola, quisiera agendar una evaluación con el Kinesiólogo Diego Zúñiga. ¿Me podrían indicar disponibilidad?"
-          wspGTag="AW-17683213103/hIexCNjQnJAcEK_WgfBB"
           agenda={true}
           agendaLink="https://ff.healthatom.io/qn3RXi"
-          agendaGTag="AW-17683213103/hCO8CLDxspAcEK_WgfBB"
           background="white"
         />
 

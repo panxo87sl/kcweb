@@ -209,7 +209,6 @@ export default function MultiProfessionalShowcase({
                     label={professional.agendaLabel || "Agenda"}
                     href={professional.agendaLink}
                     variant="centro"
-                    glAdsConversionID={professional.agendaGTag}
                   />
                 </div>
               );
@@ -224,7 +223,6 @@ export default function MultiProfessionalShowcase({
                     href={professional.wspLink}
                     variant="whatsapp"
                     wspmsg={professional.wspMsg}
-                    glAdsConversionID={professional.wspGTag}
                   />
                 </div>
               );

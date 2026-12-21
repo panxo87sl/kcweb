@@ -9,10 +9,8 @@ export default function SingleProfessionalShowcase({
   wsp = false,
   wspLink = "#",
   wspMsg = "",
-  wspGTag,
   agenda = false,
   agendaLink = "#",
-  agendaGTag,
   background = "white", // white | soft
   badgeText = "",
 }) {
@@ -44,7 +42,6 @@ export default function SingleProfessionalShowcase({
                   href={wspLink}
                   variant="whatsapp"
                   wspmsg={wspMsg}
-                  glAdsConversionID={wspGTag}
                 />
               )}
 
@@ -53,7 +50,6 @@ export default function SingleProfessionalShowcase({
                   label="Agenda"
                   href={agendaLink}
                   variant="centro"
-                  glAdsConversionID={agendaGTag}
                 />
               )}
             </div>

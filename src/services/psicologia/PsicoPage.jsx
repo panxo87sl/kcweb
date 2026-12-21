@@ -92,11 +92,9 @@ export default function PsicoPage() {
                   wspLink: "https://wa.me/56950833838",
                   wspMsg:
                     "Hola, quisiera agendar una cita con psicóloga Paulina Garcia. ¿Me podrían indicar disponibilidad?",
-                  wspGTag: "AW-17683213103/K8QLCM-4vJocEK_WgfBB",
                   agenda: true,
                   agendaLink:
                     "https://99cc847c17b2db7b36831a8547ec3db203e2aff1.agenda.softwaremedilink.com/agenda/profesional?modalidad=1&id_profesional=10&id_motivo_especialidad=17",
-                  agendaGTag: "AW-17683213103/yzWkCJ6bwJocEK_WgfBB",
                 },
                 {
                   id: "valentina-gonzalez",
@@ -125,11 +123,9 @@ export default function PsicoPage() {
                   wspLink: "https://wa.me/56950833838",
                   wspMsg:
                     "Hola, quisiera agendar una cita con psicóloga Fernanda Riveros. ¿Me podrían indicar disponibilidad?",
-                  wspGTag: "AW-17683213103/6y8eCPbSp5ocEK_WgfBB",
                   agenda: true,
                   agendaLink:
                     "https://99cc847c17b2db7b36831a8547ec3db203e2aff1.agenda.softwaremedilink.com/agenda/profesional?modalidad=1&id_profesional=36&id_motivo_especialidad=17",
-                  agendaGTag: "AW-17683213103/XXxMCNDEu5ocEK_WgfBB",
                 },
                 {
                   id: "montserrat-rivera",

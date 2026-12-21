@@ -76,7 +76,6 @@ export default function TripleProfessionalShowcase({
                           label={professional.agendaLabel || "Agenda"}
                           href={professional.agendaLink}
                           variant="centro"
-                          glAdsConversionID={professional.agendaGTag}
                         />
                       </div>
                     )}
@@ -88,7 +87,6 @@ export default function TripleProfessionalShowcase({
                           href={professional.wspLink}
                           variant="whatsapp"
                           wspmsg={professional.wspMsg}
-                          glAdsConversionID={professional.wspGTag}
                         />
                       </div>
                     )}
