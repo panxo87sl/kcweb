@@ -18,13 +18,20 @@
     <meta charset="UTF-8" />
     <!-- prepara conexión -->
     <link rel="icon" type="image/png" href="/icon.png" />
-    <!-- prepara conexión a los archivos de fuentes -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <!-- carga fuentes Montserrat y Poppins -->
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- precarga las fuentes propias del texto base y de los títulos (reglas en src/index.css) -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      href="/fonts/poppins-latin-400.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/montserrat-latin-variable.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
     />
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
