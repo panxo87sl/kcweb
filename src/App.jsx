@@ -4,6 +4,7 @@ import Navbar from "./components/layout/Navbar/Navbar";
 import Footer from "./components/layout/Footer/Footer";
 import ScrollToHash from "./components/layout/ScrollTo/ScrollToHash";
 import ScrollToTop from "./components/layout/ScrollTo/ScrollToTop";
+import ModalFiestas from "./components/common/ModalFiestas/ModalFiestas";
 
 import Home from "./services/home/Home";
 import Osteopatia from "./services/osteopatia/OsteoPage";
@@ -38,6 +39,7 @@ function LayoutWrapper({ children }) {
       {!isLanding && <Navbar />}
       {children}
       {!isLanding && <Footer />}
+      {!isLanding && <ModalFiestas />}
     </>
   );
 }

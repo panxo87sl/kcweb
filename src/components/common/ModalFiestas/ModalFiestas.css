@@ -1,0 +1,191 @@
+/* Saludo emergente de fiestas. La fuente Playfair Display solo se descarga cuando el saludo se dibuja. */
+@font-face {
+  font-family: "Playfair Display";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/playfair-display-italic-latin-400.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308,
+    U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+.modalFiestas {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(20, 12, 14, 0.55);
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.modalFiestas--abierto {
+  opacity: 1;
+}
+
+.modalFiestas__card {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  max-height: calc(100vh - 40px);
+  max-height: calc(100dvh - 40px);
+  overflow: auto;
+  background: #fbf7f2;
+  border-radius: 22px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+  text-align: center;
+  font-family: var(--font-primary);
+  color: #2a2a2a;
+  transform: translateY(16px) scale(0.98);
+  transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.modalFiestas--abierto .modalFiestas__card {
+  transform: none;
+}
+
+.modalFiestas__close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #505050;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modalFiestas__close:hover {
+  background: rgba(0, 0, 0, 0.06);
+}
+
+.modalFiestas__close:focus-visible,
+.modalFiestas__btn:focus-visible {
+  outline: 2px solid #1a1a1a;
+  outline-offset: 3px;
+}
+
+.modalFiestas__art {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 34px;
+}
+
+.modalFiestas__body {
+  padding: 4px 36px 32px;
+}
+
+.modalFiestas__over {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #6b6b6b;
+}
+
+.modalFiestas__title {
+  margin: 10px 0 0;
+  font-family: "Playfair Display", Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 46px;
+  line-height: 1.1;
+  color: #1a1a1a;
+}
+
+.modalFiestas__text {
+  margin: 16px auto 0;
+  max-width: 330px;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.65;
+  color: #3a3a3a;
+}
+
+.modalFiestas__btn {
+  margin-top: 24px;
+  min-height: 46px;
+  padding: 0 30px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--kineclin-azul);
+  color: #fff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(0, 158, 219, 0.28);
+}
+
+.modalFiestas__btn:hover {
+  background: var(--kineclin-azul-s);
+}
+
+.modalFiestas__sign {
+  display: block;
+  margin: 28px auto 0;
+  width: 120px;
+  height: auto;
+}
+
+@keyframes modalFiestas-balanceo {
+  0%,
+  100% {
+    transform: rotate(-3deg);
+  }
+  50% {
+    transform: rotate(3deg);
+  }
+}
+
+.modalFiestas__bolita {
+  transform-box: fill-box;
+  transform-origin: 50% 0;
+  animation: modalFiestas-balanceo 3.6s ease-in-out infinite;
+}
+
+.modalFiestas__bolita--2 {
+  animation-delay: -1.2s;
+}
+
+.modalFiestas__bolita--3 {
+  animation-delay: -2.4s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .modalFiestas,
+  .modalFiestas__card {
+    transition: none;
+  }
+
+  .modalFiestas__bolita {
+    animation: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .modalFiestas__body {
+    padding: 0 22px 28px;
+  }
+
+  .modalFiestas__title {
+    font-size: 40px;
+  }
+
+  .modalFiestas__over {
+    font-size: 10px;
+    letter-spacing: 1.6px;
+  }
+}
