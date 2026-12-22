@@ -15,6 +15,41 @@
       })(window, document, "script", "dataLayer", "GTM-NGL54566");
     </script>
     <!-- End Google Tag Manager -->
+    <!-- Recarga la página cuando el usuario retira una categoría de cookies que ya había aceptado, -->
+    <!-- para que GA4, Google Ads y Meta ya cargados dejen de enviar datos. Aceptar no recarga. -->
+    <script>
+      (function () {
+        var categories = ["functional", "analytics", "performance", "advertisement"];
+        var previousAccepted = [];
+        var cookie = document.cookie.match(/(?:^|;\s*)cookieyes-consent=([^;]*)/);
+        if (cookie) {
+          decodeURIComponent(cookie[1])
+            .split(",")
+            .forEach(function (item) {
+              var parts = item.split(":");
+              if (parts.length === 2 && parts[1] === "yes" && categories.indexOf(parts[0]) !== -1) {
+                previousAccepted.push(parts[0]);
+              }
+            });
+        }
+
+        document.addEventListener("cookieyes_consent_update", function (event) {
+          var accepted = [];
+          if (event.detail && event.detail.accepted) {
+            accepted = event.detail.accepted;
+          }
+          var removed = previousAccepted.some(function (category) {
+            return accepted.indexOf(category) === -1;
+          });
+          previousAccepted = accepted.filter(function (category) {
+            return categories.indexOf(category) !== -1;
+          });
+          if (removed) {
+            window.location.reload();
+          }
+        });
+      })();
+    </script>
     <meta charset="UTF-8" />
     <!-- prepara conexión -->
     <link rel="icon" type="image/png" href="/icon.png" />
