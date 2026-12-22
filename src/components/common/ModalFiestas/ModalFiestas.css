@@ -133,9 +133,34 @@
   background: var(--kineclin-azul-s);
 }
 
+.modalFiestas__check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 16px auto 0;
+  min-height: 32px;
+  font-size: 13px;
+  color: #505050;
+  cursor: pointer;
+}
+
+.modalFiestas__check input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--kineclin-azul);
+  cursor: pointer;
+}
+
+.modalFiestas__check input:focus-visible {
+  outline: 2px solid #1a1a1a;
+  outline-offset: 3px;
+}
+
 .modalFiestas__sign {
   display: block;
-  margin: 28px auto 0;
+  margin: 20px auto 0;
   width: 120px;
   height: auto;
 }

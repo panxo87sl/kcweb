@@ -56,6 +56,7 @@ export default function ModalFiestas() {
   const tarjetaRef = useRef(null);
   const botonCerrarRef = useRef(null);
   const botonPrincipalRef = useRef(null);
+  const casillaRef = useRef(null);
   const elementoPrevioRef = useRef(null);
 
   // Decide si corresponde mostrar el saludo. Se hace después de montar, nunca al compilar
@@ -122,8 +123,11 @@ export default function ModalFiestas() {
     return () => window.clearTimeout(temporizador);
   }, [estado]);
 
+  // El cierre solo se recuerda si el visitante marcó "No volver a mostrar".
   function cerrar() {
-    guardarCerrado();
+    if (casillaRef.current && casillaRef.current.checked) {
+      guardarCerrado();
+    }
     setEstado("cerrando");
   }
 
@@ -141,7 +145,7 @@ export default function ModalFiestas() {
         return;
       }
       const primero = botonCerrarRef.current;
-      const ultimo = botonPrincipalRef.current;
+      const ultimo = casillaRef.current;
       if (evento.shiftKey && document.activeElement === primero) {
         evento.preventDefault();
         ultimo.focus();
@@ -274,6 +278,10 @@ export default function ModalFiestas() {
           >
             {modalFiestas.textoBoton}
           </button>
+          <label className="modalFiestas__check">
+            <input type="checkbox" ref={casillaRef} />
+            <span>{modalFiestas.textoCasilla}</span>
+          </label>
           <img
             className="modalFiestas__sign"
             src="/modal-fiestas/firma-kineclin.png"

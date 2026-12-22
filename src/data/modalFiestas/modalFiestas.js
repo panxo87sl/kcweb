@@ -13,4 +13,5 @@ export const modalFiestas = {
   texto:
     "Gracias por confiarnos tu salud, tu bienestar y tu cuidado. Te deseamos una Navidad llena de cariño y un 2027 con mucha salud junto a los tuyos.",
   textoBoton: "Seguir navegando",
+  textoCasilla: "No volver a mostrar",
 };
